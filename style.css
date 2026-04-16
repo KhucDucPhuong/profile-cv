@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.cv-contener {
+    width: 210mm;       /* chuẩn A4 */
+    height: 297mm;  /* chiều cao A4 */
+    margin: auto;
+    background: white;
+    padding: 50px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #48dbfb;
+    background: #f5f6fa;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+.header-left h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.header-left h2 {
+    font-size: 22px;
+    color: #555;
+}
+
+.header-right p {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+.section h3 {
+  background: #48dbfb;
+  text-align: center;
+  padding: 8px 0;
+  margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.section ul {
+    padding-left: 20px;
+}
+
+.section ul li {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
